@@ -1,0 +1,18 @@
+@model IEnumerable<Disco>
+@{ ViewData["Title"] = "Discos"; }
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h2">Catálogo de discos</h1>
+    <a asp-action="Create" class="btn btn-dark">Novo disco</a>
+</div>
+<table class="table table-striped align-middle">
+    <thead><tr><th>Título</th><th>Artista</th><th>Gênero</th><th>Preço</th><th>Estoque</th><th>Ações</th></tr></thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr><td>@item.Titulo</td><td>@item.Artista</td><td>@item.GeneroMusical?.Nome</td><td>@item.Preco.ToString("C")</td><td>@item.QuantidadeEstoque</td><td>
+            <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-outline-secondary">Editar</a>
+            <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-outline-danger">Excluir</a>
+        </td></tr>
+    }
+    </tbody>
+</table>

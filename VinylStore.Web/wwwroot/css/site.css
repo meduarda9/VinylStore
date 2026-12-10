@@ -1,0 +1,7 @@
+:root { --vinyl-ink: #172126; --vinyl-green: #365b50; --vinyl-paper: #f6f2e9; }
+body { background: var(--vinyl-paper); color: var(--vinyl-ink); min-height: 100vh; }
+.vinyl-nav { background: var(--vinyl-ink); }
+.hero { color: white; background: linear-gradient(120deg, #233c37, #527568); }
+.card { border: 1px solid #e0dbd0; border-radius: 1rem; box-shadow: 0 4px 14px #1721260d; }
+.btn-dark { background: var(--vinyl-ink); }
+.table { background: white; }

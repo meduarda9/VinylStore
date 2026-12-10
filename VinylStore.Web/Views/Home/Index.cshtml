@@ -1,0 +1,14 @@
+@{
+    ViewData["Title"] = "Início";
+}
+<section class="hero p-5 rounded-4 mb-4">
+    <p class="text-uppercase small fw-bold mb-2">Sua coleção começa aqui</p>
+    <h1 class="display-4 fw-bold">Vinyl Store</h1>
+    <p class="lead">Uma loja de discos para descobrir, organizar e celebrar música.</p>
+    <a class="btn btn-light btn-lg me-2" asp-controller="Discos" asp-action="Index">Ver discos</a>
+    <a class="btn btn-outline-light btn-lg" asp-controller="GenerosMusicais" asp-action="Index">Gêneros musicais</a>
+</section>
+<div class="row g-3">
+    <div class="col-md-6"><div class="card h-100"><div class="card-body"><h2 class="h4">Catálogo de discos</h2><p>Cadastre título, artista, preço, estoque e gênero de cada disco.</p><a asp-controller="Discos" asp-action="Create" class="btn btn-dark">Cadastrar disco</a></div></div></div>
+    <div class="col-md-6"><div class="card h-100"><div class="card-body"><h2 class="h4">Gêneros musicais</h2><p>Organize os discos por gênero e mantenha o catálogo fácil de consultar.</p><a asp-controller="GenerosMusicais" asp-action="Create" class="btn btn-dark">Cadastrar gênero</a></div></div></div>
+</div>

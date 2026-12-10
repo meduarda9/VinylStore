@@ -1,0 +1,8 @@
+@model GeneroMusical
+@{ ViewData["Title"] = "Excluir gênero"; }
+<h1 class="h2">Excluir gênero musical</h1>
+<div class="alert alert-warning">Tem certeza de que deseja excluir o gênero <strong>@Model.Nome</strong>? Gêneros com discos vinculados não podem ser excluídos.</div>
+<form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <button class="btn btn-danger" type="submit">Confirmar exclusão</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+</form>

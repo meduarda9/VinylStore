@@ -1,0 +1,8 @@
+@model GeneroMusical
+@{ ViewData["Title"] = "Novo gênero"; }
+<h1 class="h2">Cadastrar gênero musical</h1>
+<form asp-action="Create" method="post">
+    <partial name="_Form" model="Model" />
+    <button class="btn btn-dark" type="submit">Salvar</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">Cancelar</a>
+</form>
